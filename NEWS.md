@@ -1,3 +1,7 @@
+# rrr 1.1.0.9000
+
+* Add eigenvectors to `rrr()` output so that loads and eigenvectors can be retrieved from a fitted model.
+
 # rrr 1.1.0
 
 * Add function - allpairs_plot
